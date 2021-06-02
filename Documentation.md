@@ -8,7 +8,7 @@
 
 
 ## Installation 
-1. Download the monsterpress-fms .
+1. Download the file-manager.
 2. Paste the folder inside your root directory 
 3. Enjoy :)
 
