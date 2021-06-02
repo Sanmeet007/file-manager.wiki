@@ -76,7 +76,7 @@ Cut or Move :   `CTRL + X`
   
 ## Usage : 
 
-Opening a file  or folder :
+**Opening a file  or folder :**
 
 To open a file  just click on the file ( or folder ) it will process and open accordingly .
 
