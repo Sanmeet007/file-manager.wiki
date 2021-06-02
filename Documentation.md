@@ -82,6 +82,9 @@ To open a file  just click on the file ( or folder ) it will process and open ac
 
 For example  .pdf  , .jpg , .svg  etc format file will open in browser itself but code files or unrecognised file will open in code editor . 
 
+![Directory Listing](https://sanmeet007.github.io/mp/img-8.png)
+
+
 > In case of folder a complete directory will be opened in the window 
 
 **Coping / Moving and then pasting to the destination :**
