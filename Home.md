@@ -122,7 +122,7 @@ Here you can update the values as per your requirement .
 1. To change chunk size  change the chunk_size : "your desired value".
 2. Change maximum upload size  , change upload  max_file_size = "some value"
 
-  For more information about this see [Pluploader documentation](https://ce-editoe) ! 
+  For more information about this see [Pluploader documentation](https://www.plupload.com/docs/) ! 
 
 *Please don't change the variables inside the object it might result in plugin breakdown.
 
@@ -155,11 +155,11 @@ _Tip : just move to desired dir and just paste your selected items ._
 
 **Q3.** How to change editor theme or settings ? 
 
->   Please check [ace-editor](https://ace-editor.com) documentation for details .
+>   Please check [ace-editor](https://ace.c9.io) documentation for details .
 
 
 
 **Developer contact :** 
-  [sanmeeet007@gmail.com](mailto: ssanmeet123@gmail.com) 
+  sanmeeet007@gmail.com
 
 Please  feel free to request any feature by sending mail to Devloper. 
