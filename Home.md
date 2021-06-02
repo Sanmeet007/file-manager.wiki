@@ -77,6 +77,10 @@ Cut or Move :   `CTRL + X`
 ## Code Editor :
  You can use `CTRL + ,` to open settings menu and `CTRL + S` to save file.
 
+> For more information about editor see 
+ [ace-editor](https://ace.c9.io) docs 
+
+
 ## Configure uploader :
 
 Since it uses  Pluploader to upload files it do so by chunking which is much better way of uploading files as it creates a partial  .part file and then injects all contents ... Hence it is fast and reliable ! 
