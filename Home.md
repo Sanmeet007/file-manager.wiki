@@ -76,6 +76,48 @@ Cut or Move :   `CTRL + X`
   
 ## Usage : 
 
+**Coping / Moving and then pasting to the destination :**
+
+First turn on edit mode and then select some files. Then click on copy ( or CTRL + C) or move ( or CTRL + X )
+ 
+After selecting  click on paste here ( or CTRL + V ) . 
+
+ 
+**Zipping  :** to Zip some files select files and then click on zip ( or CTRL + ALT + Z )
+
+**Renaming :** select the file or folder  (1 only ) and then click rename (or  CTRL + I )
+
+
+**Creating files or folder :**
+
+For creating a new file  click on top right menu ( 3 dotted one ) and select the  desired option.
+ Alternatively you can create file or folder using keyboard shortcuts see above  table of contents .
+
+**Downloading a file :** 
+
+Turn on th editor mode. Then select a single file you want to download. After selecting a file a single ( not a folder or multiple files )   a button  will appear to download the file click on download file. Yay download starts ! 
+ 
+**Uploading files :** 
+
+It's really easy to upload files and with pluploader it makes itore efficient ! 
+
+First open the uploader modal by clicking on menu ( 3 dotted one on top right )  > upload file.
+
+Then browse and select files . After that 
+click on  start upload . Hurray you files start getting uploaded
+
+  
+> Since file manager is based on Ajax you can carry on performing other tasks if you like while file is being uploaded ! 
+
+
+**Directory Listing :** 
+
+A right hand  sidebar in desktops and menu in mobile. It helps you to easily navigate b/w diffent folders . You can click up-arrow button to see further directory listing or click on load button to load that directory.
+ 
+> By default root directory is displayed
+
+
+
 ## Code Editor :
  You can use `CTRL + ,` to open settings menu and `CTRL + S` to save file.
 
