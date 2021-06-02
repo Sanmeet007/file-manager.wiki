@@ -19,7 +19,7 @@
 * Basic features likes Create, Delete, Modify, View ,  Download, Copy or  Move files  , multi-selection  and much more.
 * Fast , reliable and multi-runtime **Pluploader file uploader**  configured. Upload  multiple files ( see Extension section for supported file extensions ) 
 * Ability to create folders and files
-* Ability to compress, extract files (zip, tar)
+* Ability to compress, extract files (zip)
 * **Ace Editor** ( for editing purposes )   - Syntax highlighting for over 150+ languages, Over 35+ themes with your favorite programming styles . 
 * Lots more..
 
