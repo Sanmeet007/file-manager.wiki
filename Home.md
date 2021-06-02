@@ -88,11 +88,11 @@ For example  .pdf  , .jpg , .svg  etc format file will open in browser itself bu
 
 First turn on edit mode and then select some files. Then click on copy ( or CTRL + C) or move ( or CTRL + X )
  
-![File selection](https://sanmeet007.github.io/mp/1.jpg)
+![File selection](https://sanmeet007.github.io/mp/img-1.png)
 
 After selecting  click on paste here ( or CTRL + V ) . 
 
-![File Operations](https://img-2.url)
+![File Operations](https://sanmeet007.github.io/mp/img-2.png)
 
 **Zipping  :** to Zip some files select files and then click on zip ( or CTRL + ALT + Z )
 
@@ -104,13 +104,13 @@ After selecting  click on paste here ( or CTRL + V ) .
 For creating a new file  click on top right menu ( 3 dotted one ) and select the  desired option.
  Alternatively you can create file or folder using keyboard shortcuts see above  table of contents .
 
-![Menu Options](https://sanmeet007.github.io/mp/1.jpg)
+![Menu Options](https://sanmeet007.github.io/mp/img-3.png)
 
 **Downloading a file :** 
 
 Turn on th editor mode. Then select a single file you want to download. After selecting a file a single ( not a folder or multiple files )   a button  will appear to download the file click on download file. Yay download starts ! 
 
-![File Download](https://sanmeet007.github.io/mp/1.jpg)
+![File Download](https://sanmeet007.github.io/mp/img-4.png)
  
 **Uploading files :** 
 
@@ -122,8 +122,8 @@ Then browse and select files . After that
 click on  start upload . Hurray you files start getting uploaded.
 
 
-![File Upload](https://sanmeet007.github.io/mp/1.jpg)
-![File Uploading Start](https://sanmeet007.github.io/mp/1.jpg)
+![File Upload](https://sanmeet007.github.io/mp/img-5.png)
+![File Uploading Start](https://sanmeet007.github.io/mp/img-6.png)
 
 > Since file manager is based on Ajax you can carry on performing other tasks if you like while file is being uploaded ! 
 
@@ -132,7 +132,7 @@ click on  start upload . Hurray you files start getting uploaded.
 
 A right hand  sidebar in desktops and menu in mobile. It helps you to easily navigate b/w diffent folders . You can click up-arrow button to see further directory listing or click on load button to load that directory.
  
-![Directory Listing](https://sanmeet007.github.io/mp/1.jpg)
+![Directory Listing](https://sanmeet007.github.io/mp/img-7.png)
 
 > By default root directory is displayed
 
