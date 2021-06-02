@@ -3,8 +3,8 @@
 
 **PHP Based File manager runs well on Apache server & requires no database connection.**
 
-*Requires PHP version 7 or higher 
-*Currently supports modern browsers for best experience use Latest version of Chrome
+* Requires PHP version 7 or higher 
+* Currently supports modern browsers for best experience use Latest version of Chrome
 
 
 ## Installation 
@@ -159,7 +159,8 @@ _Tip : just move to desired dir and just paste your selected items ._
 
 
 
-**Developer contact :** 
+###  Developer contact :
+
   sanmeeet007@gmail.com
 
 Please  feel free to request any feature by sending mail to Devloper. 
