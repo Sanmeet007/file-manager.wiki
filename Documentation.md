@@ -82,7 +82,7 @@ To open a file  just click on the file ( or folder ) it will process and open ac
 
 For example  .pdf  , .jpg , .svg  etc format file will open in browser itself but code files or unrecognised file will open in code editor . 
 
-![File](https://sanmeet007.github.io/mp/img-8.png)
+![File](https://sanmeet007.github.io/mp/file.png)
 
 
 > In case of folder a complete directory will be opened in the window 
