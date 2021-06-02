@@ -74,6 +74,8 @@ Cut or Move :   `CTRL + X`
   
 **Delete selected files :**  `del ( key)`
   
+## Code Editor :
+ You can use `CTRL + ,` to open settings menu and `CTRL + S` to save file.
 
 ## Configure uploader :
 
