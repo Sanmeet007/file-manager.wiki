@@ -76,11 +76,19 @@ Cut or Move :   `CTRL + X`
   
 ## Usage : 
 
+Opening a file  or folder :
+
+To open a file  just click on the file ( or folder ) it will process and open accordingly .
+
+For example  .pdf  , .jpg , .svg  etc format file will open in browser itself but code files or unrecognised file will open in code editor . 
+
+> In case of folder a complete directory will be opened in the window 
+
 **Coping / Moving and then pasting to the destination :**
 
 First turn on edit mode and then select some files. Then click on copy ( or CTRL + C) or move ( or CTRL + X )
  
-![File selection](https://img-1.url)
+![File selection](https://sanmeet007.github.io/mp/1.jpg)
 
 After selecting  click on paste here ( or CTRL + V ) . 
 
@@ -96,13 +104,13 @@ After selecting  click on paste here ( or CTRL + V ) .
 For creating a new file  click on top right menu ( 3 dotted one ) and select the  desired option.
  Alternatively you can create file or folder using keyboard shortcuts see above  table of contents .
 
-![Menu Options](https://img-3.url)
+![Menu Options](https://sanmeet007.github.io/mp/1.jpg)
 
 **Downloading a file :** 
 
 Turn on th editor mode. Then select a single file you want to download. After selecting a file a single ( not a folder or multiple files )   a button  will appear to download the file click on download file. Yay download starts ! 
 
-![File Download](https://img-4.url)
+![File Download](https://sanmeet007.github.io/mp/1.jpg)
  
 **Uploading files :** 
 
@@ -114,8 +122,8 @@ Then browse and select files . After that
 click on  start upload . Hurray you files start getting uploaded.
 
 
-![File Upload](https://img-5.url)
-![File Uploading Start](https://img-6.url)
+![File Upload](https://sanmeet007.github.io/mp/1.jpg)
+![File Uploading Start](https://sanmeet007.github.io/mp/1.jpg)
 
 > Since file manager is based on Ajax you can carry on performing other tasks if you like while file is being uploaded ! 
 
@@ -124,7 +132,7 @@ click on  start upload . Hurray you files start getting uploaded.
 
 A right hand  sidebar in desktops and menu in mobile. It helps you to easily navigate b/w diffent folders . You can click up-arrow button to see further directory listing or click on load button to load that directory.
  
-![Directory Listing](https://img-7.url)
+![Directory Listing](https://sanmeet007.github.io/mp/1.jpg)
 
 > By default root directory is displayed
 
