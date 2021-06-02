@@ -141,6 +141,10 @@ A right hand  sidebar in desktops and menu in mobile. It helps you to easily nav
 ## Code Editor :
  You can use `CTRL + ,` to open settings menu and `CTRL + S` to save file.
 
+![Code Editor](https://sanmeet007.github.io/mp/code-editor.png)
+
+
+
 > For more information about editor see 
  [ace-editor](https://ace.c9.io) docs 
 
