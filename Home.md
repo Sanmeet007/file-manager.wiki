@@ -80,9 +80,12 @@ Cut or Move :   `CTRL + X`
 
 First turn on edit mode and then select some files. Then click on copy ( or CTRL + C) or move ( or CTRL + X )
  
+![File selection](https://img-1.url)
+
 After selecting  click on paste here ( or CTRL + V ) . 
 
- 
+![File Operations](https://img-2.url)
+
 **Zipping  :** to Zip some files select files and then click on zip ( or CTRL + ALT + Z )
 
 **Renaming :** select the file or folder  (1 only ) and then click rename (or  CTRL + I )
@@ -93,9 +96,13 @@ After selecting  click on paste here ( or CTRL + V ) .
 For creating a new file  click on top right menu ( 3 dotted one ) and select the  desired option.
  Alternatively you can create file or folder using keyboard shortcuts see above  table of contents .
 
+![Menu Options](https://img-3.url)
+
 **Downloading a file :** 
 
 Turn on th editor mode. Then select a single file you want to download. After selecting a file a single ( not a folder or multiple files )   a button  will appear to download the file click on download file. Yay download starts ! 
+
+![File Download](https://img-4.url)
  
 **Uploading files :** 
 
@@ -104,9 +111,12 @@ It's really easy to upload files and with pluploader it makes itore efficient !
 First open the uploader modal by clicking on menu ( 3 dotted one on top right )  > upload file.
 
 Then browse and select files . After that 
-click on  start upload . Hurray you files start getting uploaded
+click on  start upload . Hurray you files start getting uploaded.
 
-  
+
+![File Upload](https://img-5.url)
+![File Uploading Start](https://img-6.url)
+
 > Since file manager is based on Ajax you can carry on performing other tasks if you like while file is being uploaded ! 
 
 
@@ -114,6 +124,8 @@ click on  start upload . Hurray you files start getting uploaded
 
 A right hand  sidebar in desktops and menu in mobile. It helps you to easily navigate b/w diffent folders . You can click up-arrow button to see further directory listing or click on load button to load that directory.
  
+![Directory Listing](https://img-7.url)
+
 > By default root directory is displayed
 
 
