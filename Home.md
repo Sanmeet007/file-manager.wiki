@@ -141,7 +141,7 @@ Code :   HTML / CSS / JS / PHP
 
 **Q1.** Where will be my selected files to move or copy be pasted ? 
 
-**>**    In the directory in which you current are 
+>   In the directory in which you current are 
    
 _Tip : just move to desired dir and just paste your selected items ._
 
@@ -153,9 +153,9 @@ _Tip : just move to desired dir and just paste your selected items ._
 
  _Tip :  if you desire it to be small or larger then see configure uploader section ._
 
-**Q3. ** How to change editor theme or settings ? 
+**Q3.** How to change editor theme or settings ? 
 
->   Please check ace-editor documentation for details .
+>   Please check [ace-editor](https://ace-editor.com) documentation for details .
 
 
 
