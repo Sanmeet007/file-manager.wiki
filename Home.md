@@ -1,4 +1,4 @@
-#MonsterPress File Management System
+# MonsterPress File Management System
 
 
 **PHP Based File manager runs well on Apache server & requires no database connection.**
@@ -44,27 +44,27 @@ Table of contents ( Commands ) :
 
 ```
 
-**Turning on or off  edit mode :** `CTRL + M`
+**Turning on or off  edit mode :**  `CTRL + M`
 
-**For zipping multiple files : **
+**For zipping multiple files :** 
 After selecting desired files ( edit mode must be on )  press   ` CTRL + ALT + Z `  keys on keyboard  simultaneously 
 
-**To create folder or file : **
+**To create folder or file :** 
 For new folder : `CTRL + N`
 For new file : `CTRL + ALT + N`
 
-**Selection of files : **
+**Selection of files :** 
 While edit mode is on press `CTRL + A`  to select all or deselect all files and folders 
          
-**Renaming an file or folder : **
+**Renaming an file or folder** 
 While edit mode is on select a file  and press
  `CTRL + I ` to rename .
 
-Refreshing current directory :  `CTRL + O `
-Returning to home directory :    `CTRL + H` 
-Opening file upload modal :  `CTRL + U` 
+**Refreshing current directory :**  `CTRL + O `
+**Returning to home directory :**   `CTRL + H` 
+**Opening file upload modal :**  `CTRL + U` 
 
-Coping or moving files or folders : 
+**Coping or moving files or folders :** 
 Select your desired items and then like normal window command copy or cut ( move ) files.
 
 Copy :   `CTRL + C`
@@ -72,7 +72,7 @@ Cut or Move :   `CTRL + X`
 
 **To paste select items :**  `CTRL + V `
   
-**Delete selected files :** `del ( key)`
+**Delete selected files :**  `del ( key)`
   
 
 ## Configure uploader :
@@ -118,7 +118,7 @@ let uploader = new plupload.Uploader({
 
 Here you can update the values as per your requirement . 
 
-**Examples : **
+**Examples :** 
 1. To change chunk size  change the chunk_size : "your desired value".
 2. Change maximum upload size  , change upload  max_file_size = "some value"
 
@@ -153,12 +153,13 @@ _Tip : just move to desired dir and just paste your selected items ._
 
  _Tip :  if you desire it to be small or larger then see configure uploader section ._
 
-**Q3. **How to change editor theme or settings ? 
+**Q3. ** How to change editor theme or settings ? 
 
 >   Please check ace-editor documentation for details .
 
 
 
-**Developer contact : ** [sanmeeet007@gmail.com](mailto: ssanmeet123@gmail.com) 
+**Developer contact : ** 
+ [sanmeeet007@gmail.com](mailto: ssanmeet123@gmail.com) 
 
 Please  feel free to request any feature by sending mail to Devloper. 
